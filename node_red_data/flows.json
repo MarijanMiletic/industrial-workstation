@@ -1,0 +1,129 @@
+[
+    {
+        "id": "0b2f95aa898b6105",
+        "type": "tab",
+        "label": "Flow 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "f1fb59fecb3bfa49",
+        "type": "inject",
+        "z": "0b2f95aa898b6105",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 760,
+        "y": 220,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "33509208dfd4cfde",
+        "type": "html",
+        "z": "0b2f95aa898b6105",
+        "name": "",
+        "property": "payload",
+        "outproperty": "payload",
+        "tag": "",
+        "ret": "html",
+        "as": "single",
+        "chr": "_",
+        "x": 870,
+        "y": 220,
+        "wires": [
+            [
+                "14b6b62a289ad3d3"
+            ]
+        ]
+    },
+    {
+        "id": "14b6b62a289ad3d3",
+        "type": "websocket out",
+        "z": "0b2f95aa898b6105",
+        "name": "",
+        "x": 1210,
+        "y": 280,
+        "wires": []
+    },
+    {
+        "id": "c0c130b7ed3f860b",
+        "type": "inject",
+        "z": "0b2f95aa898b6105",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 540,
+        "y": 580,
+        "wires": [
+            [
+                "ef41dac1c901ddb4"
+            ]
+        ]
+    },
+    {
+        "id": "ef41dac1c901ddb4",
+        "type": "function",
+        "z": "0b2f95aa898b6105",
+        "name": "function 1",
+        "func": "\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 620,
+        "y": 320,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "dacf7547454c4df9",
+        "type": "file",
+        "z": "0b2f95aa898b6105",
+        "name": "",
+        "filename": "",
+        "filenameType": "str",
+        "appendNewline": true,
+        "createDir": false,
+        "overwriteFile": "false",
+        "encoding": "none",
+        "x": 760,
+        "y": 660,
+        "wires": [
+            []
+        ]
+    }
+]

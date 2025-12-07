@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  basepoint:
+    build: .
+    container_name: basepoint_workstation
+    network_mode: "host"
+    privileged: true
+    environment:
+      - RESOLUTION=1920x1080
+      - VNC_PASSWORD=password # Change this if you enable password auth in entrypoint
+    volumes:
+      - ./workspace:/home/engineer/workspace
+      - ./node_red_data:/home/engineer/.node-red
+      - ./fuxa_data:/home/engineer/_appdata
+      - ./dbeaver_data:/home/engineer/.config/DBeaverData
+      - ./backups:/home/engineer/backups
+    restart: unless-stopped
